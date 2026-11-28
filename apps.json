@@ -1,0 +1,26 @@
+{
+  "name": "YouTube Plus",
+  "identifier": "com.loganrbar.ytplus.source",
+  "sourceURL": "https://raw.githubusercontent.com/logan-r-bar/YTLite/main/apps.json",
+  "apps": [
+    {
+      "name": "YouTube Plus",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "logan-r-bar",
+      "subtitle": "A flexible enhancer for YouTube on iOS",
+      "localizedDescription": "YouTube with Plus features, built from the YTLite tweak.",
+      "iconURL": "https://raw.githubusercontent.com/logan-r-bar/YTLite/main/icon.png",
+      "tintColor": "#FF0000",
+      "versions": [
+        {
+          "version": "6.0",
+          "date": "2026-11-29",
+          "size": 153500187,
+          "downloadURL": "https://github.com/logan-r-bar/YTLite/releases/download/ytp-2/YouTubePlus_6.0.ipa",
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
