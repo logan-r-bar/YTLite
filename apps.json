@@ -9,7 +9,7 @@
       "developerName": "logan-r-bar",
       "subtitle": "A flexible enhancer for YouTube on iOS",
       "localizedDescription": "YouTube with Plus features, built from the YTLite tweak.",
-      "iconURL": "https://raw.githubusercontent.com/logan-r-bar/YTLite/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/logan-r-bar/YTLite/main/resources/icon.png",
       "tintColor": "#FF0000",
       "versions": [
         {
